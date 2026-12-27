@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "gatsby",
+  "buildCommand": "NODE_OPTIONS=--openssl-legacy-provider yarn build",
+  "outputDirectory": "public"
+}
