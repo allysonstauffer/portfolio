@@ -1,7 +1,7 @@
 ---
 date: '2024-09-01'
 title: 'Undergraduate Research Assistant'
-company: 'Cal Poly Computer Science'
+company: 'Cal Poly Computer Science and Software Engineering Department'
 location: 'San Luis Obispo, CA'
 range: 'September 2024 - June 2026'
 url: 'https://csc.calpoly.edu/'

@@ -1,7 +1,7 @@
 ---
 date: '2026-08-01'
 title: 'Software Engineer'
-company: 'Cal Poly Noyce'
+company: 'Cal Poly Noyce School of Applied Computing'
 location: 'San Luis Obispo, CA'
 range: 'August 2026 - Present'
 url: 'https://noyce.calpoly.edu/'
